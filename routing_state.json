@@ -1,0 +1,1 @@
+{"active_model": "lightgbm/gbrt-co2", "fallback_chain": ["scikit-learn/gradient-boosting-co2", "scikit-learn/random-forest-co2"]}
